@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+        form{
+            border-width: 5px;
+            border-color: red;
+            border-style: solid;
+            text-align: center;
+            margin-left: 320px;
+            margin-right: 320px;
+            text-transform: capitalize;
+            background-color: bisque;
+            border-radius: 50px;
+        }
+        p{
+            text-align: center;
+            word-spacing: 8px;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        }
+        input{
+            background-color: powderblue;
+        }
+        input[type=password]{
+            background-color: lightgreen;
+        }
+        select{
+            background-color: lightpink;
+           padding: 8px 12px;
+           text-align: center;
+           border: 3px solid purple;
+        }
+        h1:hover{
+            color: blueviolet;
+            font-size: 70px;
+        }
+        i{
+            color: black;
+            cursor: wait;
+        }
+        h2{
+            text-shadow: 2px 2px 3px blue ,2px 2px 3px red;
+        }
+        .star:hover{
+            color:orange;
+            background-color: white;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        
+        <h1>FACEBOOK <i class="fa-brands fa-facebook"></i></h1>
+        <h2>Create a new account</h2>
+
+    <h4>It's quick and easy.</h4>
+    <input type="text" class="names" name="abc" id="1" placeholder="First-name"> <input type="text" class="name" name="abc" id="2" placeholder="surname">
+    <p>Date Of Birth?<p>
+        <select name="date">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+            <option value="7">7</option>
+            <option value="8">8</option>
+            <option value="9">9</option>
+            <option value="10">10</option>
+        </select>  <select name="month">
+            <option value="jan">jan</option>
+            <option value="feb">feb</option>
+            <option value="march">march</option>
+            <option value="april">april</option>
+            <option value="may">may</option>
+            <option value="june">june</option>
+            <option value="july">july</option>
+            <option value="august">august</option>
+            <option value="sept">sept</option>
+            <option value="oct">oct</option>
+        </select>  <select name="year">
+            <option value="2015">2015</option>
+            <option value="2016">2016</option>
+            <option value="2017">2017</option>
+            <option value="2018">2018</option>
+            <option value="2019">2019</option>
+            <option value="2020">2020</option>
+            <option value="2021">2021</option>
+            <option value="2022">2022</option>
+            <option value="2023">2023</option>
+            <option value="2024">2024</option>
+            <option value="2025">2025</option>
+        </select>
+        <br>
+        <br>
+        <input type="email" placeholder="write your email" required="required">
+        <br>
+        <br>
+        <input type="password" placeholder="enter your password">
+        <p>People who use our service may have uploaded your contact information to Facebook. Learn more.<br>
+        By clicking Sign Up, you agree to our Terms, Privacy Policy and Cookies Policy.<br> You may receive SMS notifications from us and can opt out at any time.</p>
+        <input type="submit" name="sign-up" value="sign up" class="star">
+        <p><a href="" >Already have an account?</a><p>
+        </form>
+    </body>
+</html>
